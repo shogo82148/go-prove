@@ -24,7 +24,7 @@ jobs:
       - name: Run gocredits
         run: make credits
       - name: commit and create a pull request
-        uses: shogo82148/actions-commit-and-create-pr@v1.1.4
+        uses: shogo82148/actions-commit-and-create-pr@v1.2.0
         with:
           commit-message: Update CREDITS
           title: Update CREDITS
